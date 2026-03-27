@@ -1,0 +1,1 @@
+Customer Transaction & Revenue Analysis is a SQL Server project that analyzes banking transactions using joins, CTEs, and window functions to uncover revenue trends, customer spending patterns, and high-risk transactions.
